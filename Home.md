@@ -77,54 +77,7 @@ The system utilizes deep seawater's natural CO₂ absorption capabilities, enhan
    - Mineral processing plants
 
 ### 2.2 Process Flow
-flowchart TB
-    subgraph DeepWater["Deep Water Intake System"]
-        DW[Deep Water Source 200-300m] --> IF[Intake Filters]
-        IF --> PP[Primary Pumps]
-    end
-
-    subgraph MainProcess["Main Process Loop"]
-        PP --> PF[Primary Filtration]
-        PF --> SF[Secondary Filtration]
-        SF --> TC[Temperature Control]
-        TC --> SC[Spray Chambers]
-        
-        AI[Atmospheric Air Intake] --> AF[Air Filtration]
-        AF --> SC
-        
-        SC --> CB[Collection Basin]
-        CB --> PH[pH Adjustment]
-    end
-
-    subgraph ChemicalProcess["Chemical Processing"]
-        PH --> AP[Alkalinity Processing]
-        AP --> PC[Precipitation Chamber]
-        PC --> SS[Solid Separation]
-        
-        NA[NaOH Storage] --> AP
-        CA[Ca(OH)2 Storage] --> AP
-    end
-
-    subgraph MineralRecovery["Mineral Recovery"]
-        CB --> IE[Ion Exchange]
-        IE --> MC[Mineral Concentration]
-        MC --> ER[Electrochemical Recovery]
-        ER --> MP[Mineral Products]
-    end
-
-    subgraph WaterManagement["Water Management"]
-        SS --> WT[Water Treatment]
-        WT --> QC[Quality Control]
-        QC --> DC{Decision}
-        DC -->|Pass| OR[Ocean Return]
-        DC -->|Fail| WT
-    end
-
-    subgraph Products["Output Products"]
-        SS --> CS[Carbonate Storage]
-        MP --> MS[Mineral Storage]
-    end
-
+![Expanded Process Flow](https://preview.redd.it/kdtusy9h4ryd1.png?width=3840&format=png&auto=webp&s=2c0779c6d404c1487393786c8c0fd5775dc808f2)
 ### 2.3 Innovation Elements
 1. Advanced Materials:
    - Corrosion-resistant alloys
@@ -274,12 +227,12 @@ flowchart TB
 - Technology optimization
 
 ### 6.2 Phase 2: Scaling (2030-2040)
-#### Phase 2a (2030-2035)
+1. Phase 2a (2030-2035)
 - 100 facilities (mix of sizes)
 - Total capture: 250 Mt CO₂/year
 - Industrial integration
 - Cost reduction through scale
-#### Phase 3 (2035-2040):
+2. Phase 2b (2035-2040):
 - 500 facilities globally
 - Total capture: 2 Gt CO₂/year
 - Full supply chain development
