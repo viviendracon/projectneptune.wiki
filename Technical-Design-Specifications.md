@@ -1,4 +1,3 @@
-# Technical Design Specification
 ## Integrated Seawater-Based Carbon Capture Facility
 ### Engineering Implementation Document v1.0
 
