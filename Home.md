@@ -77,7 +77,53 @@ The system utilizes deep seawater's natural CO₂ absorption capabilities, enhan
    - Mineral processing plants
 
 ### 2.2 Process Flow
-[Process Image]
+flowchart TB
+    subgraph DeepWater["Deep Water Intake System"]
+        DW[Deep Water Source 200-300m] --> IF[Intake Filters]
+        IF --> PP[Primary Pumps]
+    end
+
+    subgraph MainProcess["Main Process Loop"]
+        PP --> PF[Primary Filtration]
+        PF --> SF[Secondary Filtration]
+        SF --> TC[Temperature Control]
+        TC --> SC[Spray Chambers]
+        
+        AI[Atmospheric Air Intake] --> AF[Air Filtration]
+        AF --> SC
+        
+        SC --> CB[Collection Basin]
+        CB --> PH[pH Adjustment]
+    end
+
+    subgraph ChemicalProcess["Chemical Processing"]
+        PH --> AP[Alkalinity Processing]
+        AP --> PC[Precipitation Chamber]
+        PC --> SS[Solid Separation]
+        
+        NA[NaOH Storage] --> AP
+        CA[Ca(OH)2 Storage] --> AP
+    end
+
+    subgraph MineralRecovery["Mineral Recovery"]
+        CB --> IE[Ion Exchange]
+        IE --> MC[Mineral Concentration]
+        MC --> ER[Electrochemical Recovery]
+        ER --> MP[Mineral Products]
+    end
+
+    subgraph WaterManagement["Water Management"]
+        SS --> WT[Water Treatment]
+        WT --> QC[Quality Control]
+        QC --> DC{Decision}
+        DC -->|Pass| OR[Ocean Return]
+        DC -->|Fail| WT
+    end
+
+    subgraph Products["Output Products"]
+        SS --> CS[Carbonate Storage]
+        MP --> MS[Mineral Storage]
+    end
 
 ### 2.3 Innovation Elements
 1. Advanced Materials:
